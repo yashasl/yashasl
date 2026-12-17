@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="./assets/yashas.jpg" width="170" alt="Yashas L" />
-
-# Hey, I'm Yashas 👋
+# Yashas L
 
 **Full-Stack Developer · GSoC Aspirant · Founding Member [@OSSC-DBIT](https://github.com/OSSC-DBIT)**
 
@@ -18,15 +16,13 @@
 
 ### About me
 
-- 🎓 CSE student at **Don Bosco Institute of Technology**, Bengaluru (2024–2028), CGPA 9.47
-- 🛠️ I like building things end to end: React on the front, Node or Python behind it, and the database underneath
-- ⚡ Lately: real-time sync with CRDTs, and retrieval-augmented generation (RAG)
-- 🌱 Contributing to open source at **OSSC-DBIT** and **AOSSIE**, working towards GSoC
-- 🐧 Fedora + Hyprland on my daily driver
+I'm a CSE student at **Don Bosco Institute of Technology**, Bengaluru (2024–2028). I like building things end to end: React on the front, Node or Python behind it, and the database underneath. Lately I've been into real-time sync with CRDTs and retrieval-augmented generation.
+
+I contribute to open source at **OSSC-DBIT** and **AOSSIE**, and I'm working towards GSoC. Daily driver: Fedora with Hyprland.
 
 ---
 
-### ⭐ Featured projects
+### Featured projects
 
 <table>
 <tr>
@@ -84,7 +80,7 @@ Students and staff report lost items, log found ones, and get matched.
 
 ---
 
-### 🌍 Open source
+### Open source
 
 | Project | What I did |
 |---|---|
@@ -96,7 +92,7 @@ Students and staff report lost items, log found ones, and get matched.
 
 ---
 
-### 🧰 Tech stack
+### Tech stack
 
 **Languages**<br/>
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -128,11 +124,11 @@ Students and staff report lost items, log found ones, and get matched.
 
 ---
 
-### 🏆 Achievements
+### Achievements
 
-- 🥇 **Winner**, IEEE Signal Processing Hackathon (Signal Quest, CMRIT)
-- 🥉 **3rd place**, Vignanotsava 2025, with an IoT-based radar system
-- 💻 9 hackathons so far: 5 offline, 3 virtual and 1 gameathon
+- **Winner**, IEEE Signal Processing Hackathon (Signal Quest, CMRIT)
+- **3rd place**, Vignanotsava 2025, with an IoT-based radar system
+- 9 hackathons so far: 5 offline, 3 virtual and 1 gameathon
 
 ---
 
