@@ -22,64 +22,6 @@ I contribute to open source at **OSSC-DBIT** and **AOSSIE**, and I'm working tow
 
 ---
 
-### Featured projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### [SyncPad](https://github.com/yashasl/SyncPad)
-Real-time collaborative text editor, like a minimal Google Docs. Edits made offline merge cleanly on reconnect.
-
-- CRDT (RGA) written from scratch, no library
-- Live cursors, comments, per-user undo, version history
-- Keystroke on a 100k-char doc: **22 ms → 0.2 ms**
-
-`TypeScript` `React` `Node.js` `WebSockets` `PostgreSQL` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-#### [F1 Race Intelligence RAG](https://github.com/yashasl/F1-Race-Intelligence-RAG-)
-Explore Formula 1 data from 2021–2025 and ask questions about it in plain English.
-
-- Season data chunked for semantic search
-- Pinecone retrieval + Gemini answers
-- Dashboards for drivers, teams and races
-
-`Python` `FastAPI` `React` `Pinecone` `Gemini`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [FoodRescue AI](https://github.com/yashasl/FoodRescurer-AI)
-Connects restaurants with surplus food to NGOs, buyers and delivery partners.
-
-- Five roles, each with its own dashboard
-- AI checks for urgency, safety and matching
-- Live chat and maps with Socket.IO + Leaflet
-
-`React` `Node.js` `MongoDB` `FastAPI` `Llama`
-
-</td>
-<td width="50%" valign="top">
-
-#### [Campus Lost & Found](https://github.com/yashasl/Campus-lost-found)
-Students and staff report lost items, log found ones, and get matched.
-
-- Search, match review and claim flow
-- Admin dashboard with live statistics
-
-`React` `Tailwind` `FastAPI` `SQLAlchemy` `SQLite`
-
-</td>
-</tr>
-</table>
-
----
-
 ### Open source
 
 | Project | What I did |
@@ -121,14 +63,6 @@ Students and staff report lost items, log found ones, and get matched.
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-
----
-
-### Achievements
-
-- **Winner**, IEEE Signal Processing Hackathon (Signal Quest, CMRIT)
-- **3rd place**, Vignanotsava 2025, with an IoT-based radar system
-- 9 hackathons so far: 5 offline, 3 virtual and 1 gameathon
 
 ---
 
