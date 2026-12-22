@@ -34,6 +34,19 @@ I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where my first PR t
 
 ---
 
+### Activity overview
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=yashasl&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=00000000&title_color=58a6ff&icon_color=58a6ff&text_color=8b949e" alt="GitHub stats" />
+<img height="165" src="https://streak-stats.demolab.com?user=yashasl&hide_border=true&background=00000000&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="Contribution streak" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yashasl&theme=transparent" alt="Contribution graph" />
+
+</div>
+
+---
+
 ### Tech stack
 
 **Languages**<br/>
