@@ -2,9 +2,9 @@
 
 # Yashas L
 
-**Full-Stack Developer · GSoC Aspirant · Founding Member [@OSSC-DBIT](https://github.com/OSSC-DBIT)**
+**Full-Stack Developer · GSoC Aspirant · Founding Member [@OSSC-DBIT](https://github.com/OSSC-DBIT) · Contributor [@AOSSIE-Org](https://github.com/AOSSIE-Org)**
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=I+build+real-time+collaborative+apps;Wrote+my+own+CRDT+for+SyncPad;RAG+pipelines+%C2%B7+MERN+%C2%B7+FastAPI;Open+source+%40+OSSC-DBIT)](https://yashas.runs-on.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=I+build+real-time+collaborative+apps;Wrote+my+own+CRDT+for+SyncPad;RAG+pipelines+%C2%B7+MERN+%C2%B7+FastAPI;Open+source+%40+OSSC-DBIT+%26+AOSSIE)](https://yashas.runs-on.dev)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-yashas.runs--on.dev-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yashas.runs-on.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yashas_L-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yashas-l-799407331/)
@@ -18,7 +18,7 @@
 
 I'm a CSE student at **Don Bosco Institute of Technology**, Bengaluru (2024–2028). I like building things end to end: React on the front, Node or Python behind it, and the database underneath. Lately I've been into real-time sync with CRDTs and retrieval-augmented generation.
 
-I contribute to open source at **OSSC-DBIT**, and I'm working towards GSoC. Daily driver: Fedora with Hyprland.
+I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where my first PR to OpenVerifiableLLM was merged in December 2026, and I'm working towards GSoC. Daily driver: Fedora with Hyprland.
 
 ---
 
