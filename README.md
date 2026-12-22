@@ -28,7 +28,7 @@ I contribute to open source at **OSSC-DBIT**, and I'm working towards GSoC. Dail
 |---|---|
 | [OSSC-DBIT/lakshya](https://github.com/OSSC-DBIT/lakshya) | Six-hourly listing refresh, validation and bug fixes (merged) |
 | [OSSC-DBIT/pcms](https://github.com/OSSC-DBIT/pcms) | Frontend work on the campus maintenance platform (merged) · [live](https://pcms.webuildnow.in/) |
-| [AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) | Opened PRs for provenance checks and fail-closed validation (under review) |
+| [AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) | Made `check_prep` fail closed when Python asserts are disabled ([#427](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/427), merged) · provenance checks in `loo_eval.py` ([#416](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/416), under review) |
 | [AOSSIE-Org/SkillBot](https://github.com/AOSSIE-Org/SkillBot) | Opened a PR for a configurable Ollama startup timeout (under review) |
 | [mithun50/fedora-hyprland-dotfiles](https://github.com/mithun50/fedora-hyprland-dotfiles) | Lenovo LOQ support and a Wayland autostart fix (merged) |
 
