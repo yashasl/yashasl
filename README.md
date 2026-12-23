@@ -18,7 +18,7 @@
 
 I'm a CSE student at **Don Bosco Institute of Technology**, Bengaluru (2024–2028). I like building things end to end: React on the front, Node or Python behind it, and the database underneath. Lately I've been into real-time sync with CRDTs and retrieval-augmented generation.
 
-I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where my first PR to OpenVerifiableLLM was merged in December 2026, and I'm working towards GSoC. Daily driver: Fedora with Hyprland.
+I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where two of my PRs to OpenVerifiableLLM were merged in December 2026, and I'm working towards GSoC. Daily driver: Fedora with Hyprland.
 
 ---
 
@@ -28,7 +28,7 @@ I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where my first PR t
 |---|---|
 | [OSSC-DBIT/lakshya](https://github.com/OSSC-DBIT/lakshya) | Six-hourly listing refresh, validation and bug fixes (merged) |
 | [OSSC-DBIT/pcms](https://github.com/OSSC-DBIT/pcms) | Frontend work on the campus maintenance platform (merged) · [live](https://pcms.webuildnow.in/) |
-| [AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) | Made `check_prep` fail closed when Python asserts are disabled ([#427](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/427), merged) · provenance checks in `loo_eval.py` ([#416](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/416), under review) |
+| [AOSSIE-Org/OpenVerifiableLLM](https://github.com/AOSSIE-Org/OpenVerifiableLLM) | Made `check_prep` fail closed when Python asserts are disabled ([#427](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/427), merged) · run and dataset provenance checks in `loo_eval.py` ([#416](https://github.com/AOSSIE-Org/OpenVerifiableLLM/pull/416), merged) |
 | [AOSSIE-Org/SkillBot](https://github.com/AOSSIE-Org/SkillBot) | Opened a PR for a configurable Ollama startup timeout (under review) |
 | [mithun50/fedora-hyprland-dotfiles](https://github.com/mithun50/fedora-hyprland-dotfiles) | Lenovo LOQ support and a Wayland autostart fix (merged) |
 
