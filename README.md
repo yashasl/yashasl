@@ -22,6 +22,14 @@ I contribute to open source at **OSSC-DBIT** and **AOSSIE**, where three of my P
 
 ---
 
+### Featured project
+
+**[SyncPad](https://github.com/yashasl/SyncPad)**: a real-time collaborative text editor, like a minimal Google Docs. Merging is done by a CRDT I wrote from scratch (RGA, no library), so offline edits merge cleanly when the connection comes back, and a keystroke on a 100,000-character document takes about 0.2 ms.
+
+TypeScript · React · Node.js · WebSockets · PostgreSQL · Docker. Run it with `docker compose up --build`; CI publishes the [`syncpad-server`](https://github.com/users/yashasl/packages/container/package/syncpad-server) and [`syncpad-web`](https://github.com/users/yashasl/packages/container/package/syncpad-web) images to GitHub Container Registry.
+
+---
+
 ### Open source
 
 | Project | What I did |
